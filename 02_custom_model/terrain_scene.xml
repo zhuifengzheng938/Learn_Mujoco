@@ -1,0 +1,12 @@
+<mujoco model="terrain_scene">
+  <compiler angle="radian" meshdir="."/>
+
+  <asset>
+    <mesh name="terrain" file="terrain.stl"/>
+  </asset>
+
+  <worldbody>
+    <light directional="true" pos="0 0 3" dir="0 0 -1"/>
+    <geom name="ground" type="mesh" mesh="terrain" rgba="0.6 0.7 0.6 1"/>
+  </worldbody>
+</mujoco>
